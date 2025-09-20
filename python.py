@@ -87,9 +87,3 @@ plt.ylabel("Petal Length (cm)")
 plt.legend(title="Species", labels=species_names)
 plt.show()
 
-#OUTPUTS
-print("\nFindings:")
-print("1. Sepal length generally increases with index in this dataset.")
-print("2. Setosa species has the smallest petal length on average.")
-print("3. Sepal width is roughly normally distributed around 3 cm.")
-print("4. Scatter plot shows clear separation between Setosa and other species.")
